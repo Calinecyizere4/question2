@@ -226,8 +226,8 @@ Current deployment on **Sepolia Testnet**:
 
 | Contract                                | Address                                      |
 | :-------------------------------------- | :------------------------------------------- |
-| **ShipmentTracker Proxy**               | `0x33F4a2E02975Fe83516d122F4DA807f71836aAA8` |
-| **ShipmentTracker Implementation (V1)** | `0x0b2DC81d5F9B3e010e0508de3a6b18A92585F68b` |
+| **ShipmentTracker Proxy**               | 0xA1e3d468a344ef68d2a3Ce2F1948e33e967a41A0` |
+| **ShipmentTracker Implementation (V1)** | `0x909c81A0729F5c18ea996Ba20b7C204B7e4167E8` |
 
 _(See `address-deployment.json` for the latest auto-generated details.)_
 
