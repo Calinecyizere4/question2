@@ -99,7 +99,7 @@ const tempGauge = new client.Gauge({
 
 // 2. Network & Contract Configuration
 const RPC_URL = "https://eth-sepolia.g.alchemy.com/v2/43BB0KpCnJSqwnBmX4EkO";
-const CONTRACT_ADDRESS = "0x26d5bb9423c39C39928229f44Bc8C304Bc3188DA";
+const CONTRACT_ADDRESS = "0xA1e3d468a344ef68d2a3Ce2F1948e33e967a41A0";
 
 // We only need the read function for state polling
 const abi = [

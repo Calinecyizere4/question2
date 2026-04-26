@@ -1,7 +1,7 @@
 const { ethers, upgrades } = require("hardhat");
 
 async function main() {
-  const PROXY_ADDRESS = "0x26d5bb9423c39C39928229f44Bc8C304Bc3188DA"; 
+  const PROXY_ADDRESS = "0xA1e3d468a344ef68d2a3Ce2F1948e33e967a41A0"; 
 
   console.log("Upgrading ShipmentTracker to V2...");
 

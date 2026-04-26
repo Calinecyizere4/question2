@@ -3,11 +3,14 @@ global:
 
 scrape_configs:
   - job_name: 'shipment_exporter'
-    scrape_interval: 5s # Faster updates for testing
+    scrape_interval: 5s
+    metrics_path: /metrics
     static_configs:
-      - targets: ['host.docker.internal:9000']
-      # "host.docker.internal" allows the container to see your local machine
-  # If you eventually use an exporter for Ethereum/Blockchain data:
+      - targets: ['exporter:9000']
+
+  # Optional: future blockchain exporter (same service or different one)
   # - job_name: 'ethereum_exporter'
+  #   scrape_interval: 10s
+  #   metrics_path: /metrics
   #   static_configs:
-  #     - targets: ['host.docker.internal:9000']
+  #     - targets: ['exporter:9000']

@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { ethers } from 'ethers';
 
-const CONTRACT_ADDRESS = "0x26d5bb9423c39C39928229f44Bc8C304Bc3188DA";
+const CONTRACT_ADDRESS = "0xA1e3d468a344ef68d2a3Ce2F1948e33e967a41A0";
 const RPC_URL = "https://eth-sepolia.g.alchemy.com/v2/S9lkIiUZkQwsWyyNCoHvA";
 const ABI = ["function shipmentTemperatures(uint256) public view returns (uint256)"];
 

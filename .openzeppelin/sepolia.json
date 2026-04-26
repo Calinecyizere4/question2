@@ -9,6 +9,11 @@
       "address": "0x26d5bb9423c39C39928229f44Bc8C304Bc3188DA",
       "txHash": "0x9bcf278f84f5fbc8a3dbbc33e025443aaed933824105ceaa3d013c3760d8d5dc",
       "kind": "transparent"
+    },
+    {
+      "address": "0xA1e3d468a344ef68d2a3Ce2F1948e33e967a41A0",
+      "txHash": "0x1cf435fde5996404ecb1849d15f95d96cfe19089faa87fd993de0c098f461252",
+      "kind": "transparent"
     }
   ],
   "impls": {
